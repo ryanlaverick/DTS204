@@ -1,0 +1,26 @@
+DTS204: CYBER SECURITY IN BUSINESS | COMMON INCIDENT CASE NBLD-A2-IR
+SYNTHETIC OFFLINE CASE FACTS (NOT A RECORD OF A REAL INCIDENT)
+
+Eight weeks after the Assessment 1 baseline, NBLD is preparing for a public-sector tender.
+The 19 October 2026 Monday-morning events may or may not be causally related.
+The organisation operates Warehouse Dispatch & Supplier Integration and handles supplier files,
+shipment records and customer delivery data. Disruption becomes critical after two hours.
+An existing supplier account is shared and has no MFA. Not every A1 improvement was completed.
+Current constraints: first-year improvement budget £160,000; case challenge lowers it to
+£120,000 and permits at most 60 minutes of additional PLANNED downtime.
+
+SYSTEMS AND TRUST BOUNDARIES (FOR ARCHITECTURE DESIGN)
+- Remote supplier -> supplier gateway SUPPLIER-GW-01 -> dispatch service DISPATCH-APP-01
+- Dispatch -> database DISPATCH-DB-01; internal file server; staff endpoints
+- Identity provider and access controls; endpoint protection; firewall and network segmentation
+- Central logging (coverage incomplete); scheduled backup services
+All IPs, names, addresses and organisations in this pack are fictional/reserved examples.
+
+LEGAL / PRIVACY INTERPRETATION
+No supplied record proves personal data was viewed, exported or disclosed.
+Students must consider investigation and reporting duties conditionally, not claim that a
+regulatory notification is automatically required.
+
+ASSIGNMENT CONTINUITY
+A2 is standalone. Students must not import their own A1 Nmap outputs or risk register.
+The supplied BASE-001..BASE-006 status record gives the common A1-to-A2 context.

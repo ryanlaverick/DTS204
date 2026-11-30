@@ -1,0 +1,14 @@
+﻿test_id,account,account_kind,role,mfa_observed,resource,action,business_expected,business_reason
+PTEST-01,supplier_support,shared,SUPPLIER,no,dispatch_export,download,DENY,Shared supplier account must not export files
+PTEST-02,supplier.kim,named,SUPPLIER,yes,dispatch_export,download,ALLOW,Named MFA-enabled supplier support must keep required access
+PTEST-03,supplier.lee,named,SUPPLIER,no,dispatch_export,download,DENY,Supplier export without MFA must be blocked
+PTEST-04,warehouse.alex,named,WAREHOUSE,yes,dispatch_board,view,ALLOW,Warehouse work must remain available
+PTEST-05,it.admin,named,ADMIN,no,admin_console,modify,DENY,Privileged change without MFA must be blocked
+PTEST-06,it.admin,named,ADMIN,yes,admin_console,modify,ALLOW,Authorised MFA-enabled administrator must retain access
+PTEST-07,supplier.lee,named,SUPPLIER,yes,admin_console,modify,DENY,Supplier cannot modify admin console
+PTEST-08,warehouse.alex,named,WAREHOUSE,yes,dispatch_export,download,DENY,Warehouse operator cannot bulk-export supplier files
+PTEST-09,dispatch.manager,named,MANAGER,yes,dispatch_board,view,ALLOW,Manager must view dispatch status
+PTEST-10,supplier_support,shared,SUPPLIER,yes,dispatch_export,download,DENY,Shared account disallowed regardless of MFA flag
+PTEST-11,dispatch.manager,named,MANAGER,no,dispatch_export,download,DENY,Sensitive managerial export requires MFA
+PTEST-12,dispatch.manager,named,MANAGER,yes,dispatch_export,download,ALLOW,Managerial export with MFA remains possible
+PTEST-13,warehouse.june,named,WAREHOUSE,no,dispatch_board,view,ALLOW,Ordinary warehouse viewing remains possible under current scope

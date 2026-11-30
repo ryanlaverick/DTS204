@@ -1,0 +1,7 @@
+﻿event_id,timestamp_utc,hostname,event_type,account,process_or_object,detail,record_source,severity
+HOST-001,2026-10-19T08:15:00Z,DISPATCH-APP-01,process_start,svc_dispatch,backup_sync.exe,publisher_not_recorded,host_sensor,medium
+HOST-002,2026-10-19T08:16:00Z,DISPATCH-APP-01,process_start,svc_dispatch,powershell.exe,command_line_not_captured,host_sensor,medium
+HOST-003,2026-10-19T08:17:00Z,DISPATCH-APP-01,file_access,svc_dispatch,supplier_exchange.tmp,path=/srv/exchange/staging; bytes=2048,file_audit,low
+HOST-004,2026-10-19T08:19:00Z,DISPATCH-APP-01,cpu_warning,SYSTEM,dispatch_worker,cpu_peak_percent=92,monitor,medium
+HOST-005,2026-10-19T08:26:00Z,LAPTOP-WH-07,endpoint_alert,warehouse.alex,browser_process,suspicious_link_reputation; disposition=blocked,endpoint_sensor,medium
+HOST-006,2026-10-19T08:31:00Z,DISPATCH-APP-01,service_restart,SYSTEM,dispatch_worker,restart_requested_by_service_manager,system_log,medium

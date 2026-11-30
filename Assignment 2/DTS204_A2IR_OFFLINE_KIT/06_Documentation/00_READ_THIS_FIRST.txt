@@ -1,0 +1,13 @@
+DTS204: CYBER SECURITY IN BUSINESS
+NBLD-A2-IR | STUDENT DOCUMENTATION
+
+START HERE
+1. Read 01_Assessment_2 (authoritative assessment requirements).
+2. Read 02_Evidence_Pack_Getting_Started_Guide to understand the six folders.
+3. Use 03_Student_Offline_Step_by_Step_Guide for the CSV investigations and two offline validations.
+4. Use 04_Offline_Investigation_Quick_Reference for optional tool examples.
+5. Use 05_Two_Control_Validations_Quick_Checklist to check both before/after tests.
+6. Use 06_Part_1_Artefacts_Architecture_and_Recovery_Guide for the remaining technical outputs.
+7. Use 07_Assessment_2_Submission_Checklist before submitting Parts 1, 2 and 3.
+
+These are method guides, not worked solutions. Students must produce their own findings, rule changes, risk decisions and justifications. No lab or SIEM is required. No lecturer answer files are present.

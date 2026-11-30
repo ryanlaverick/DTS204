@@ -1,0 +1,4 @@
+﻿event_id,timestamp_utc,recipient_or_sender,peer,subject,disposition,clicked_link,detail
+MAIL-001,2026-10-19T08:07:00Z,warehouse.alex,invoice-update@outside.example,Potential supplier invoice update,delivered,unknown,user_report_at_08:25
+MAIL-002,2026-10-19T08:25:00Z,warehouse.alex,service-desk@nbld.example,Reported suspicious invoice email,internal_report,not_applicable,message forwarded to security
+MAIL-003,2026-10-19T08:29:00Z,dispatch.manager,service-desk@nbld.example,Dispatch backlog increasing,internal_report,not_applicable,operation impact reported

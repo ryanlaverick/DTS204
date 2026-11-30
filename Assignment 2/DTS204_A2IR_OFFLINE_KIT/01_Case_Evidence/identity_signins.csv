@@ -1,0 +1,15 @@
+﻿event_id,timestamp_utc,account,source_ip,result,mfa_observed,account_type,detail
+AUTH-001,2026-10-19T08:10:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-002,2026-10-19T08:11:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-003,2026-10-19T08:12:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-004,2026-10-19T08:13:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-005,2026-10-19T08:14:00Z,supplier_support,198.51.100.44,SUCCESS,no,shared,authenticated
+AUTH-006,2026-10-19T08:15:00Z,warehouse.alex,10.20.10.43,SUCCESS,yes,named,authenticated
+AUTH-007,2026-10-19T08:17:00Z,supplier.lee,203.0.113.66,FAILURE,yes,named,invalid_password
+AUTH-008,2026-10-19T08:18:00Z,supplier.lee,203.0.113.66,SUCCESS,yes,named,authenticated
+AUTH-009,2026-10-19T08:19:00Z,it.admin,198.51.100.77,FAILURE,no,named,invalid_password
+AUTH-010,2026-10-19T08:20:00Z,it.admin,198.51.100.77,FAILURE,no,named,invalid_password
+AUTH-011,2026-10-19T08:21:00Z,it.admin,198.51.100.77,SUCCESS,no,named,authenticated
+AUTH-012,2026-10-19T08:23:00Z,supplier_support,198.51.100.44,SESSION_END,no,shared,session_timeout
+AUTH-013,2026-10-19T08:27:00Z,warehouse.june,10.20.10.47,FAILURE,yes,named,invalid_password
+AUTH-014,2026-10-19T08:28:00Z,warehouse.june,10.20.10.47,SUCCESS,yes,named,authenticated

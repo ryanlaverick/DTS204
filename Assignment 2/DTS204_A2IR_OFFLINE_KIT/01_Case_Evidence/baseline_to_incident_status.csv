@@ -1,0 +1,7 @@
+﻿event_id,domain,item,status,confidence,supporting_information
+BASE-001,Identity,Supplier shared account,Still enabled at incident time,CONFIRMED,No MFA for shared supplier_support identity
+BASE-002,Network,Unused training HTTP service,Closed before A2 incident,CONFIRMED,Change ticket archived; not a live incident exposure
+BASE-003,Network,Restricted egress destination,Implemented for 198.51.100.25,CONFIRMED,Firewall NET entries show selected denies
+BASE-004,Monitoring,Central log collection,Coverage list incomplete,UNKNOWN,Receipt from all relevant hosts not verified
+BASE-005,Recovery,Scheduled dispatch backups,"Jobs recorded, restore test overdue",CONFIRMED,See backup records; recoverability remains unknown
+BASE-006,Supplier,Gateway patch schedule,Pending coordination,ASSESSED,Supplier change control required; no compromise evidence

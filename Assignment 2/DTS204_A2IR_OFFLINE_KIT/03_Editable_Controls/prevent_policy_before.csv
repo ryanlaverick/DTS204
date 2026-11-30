@@ -1,0 +1,7 @@
+﻿rule_id,priority,account_kind,role,mfa_required,resource,action,decision
+P01,100,shared,SUPPLIER,ANY,dispatch_export,download,ALLOW
+P02,90,named,SUPPLIER,ANY,dispatch_export,download,ALLOW
+P03,80,named,WAREHOUSE,ANY,dispatch_board,view,ALLOW
+P04,75,named,MANAGER,ANY,dispatch_board,view,ALLOW
+P05,70,named,ADMIN,ANY,admin_console,modify,ALLOW
+P06,60,named,MANAGER,ANY,dispatch_export,download,ALLOW

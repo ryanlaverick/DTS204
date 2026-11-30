@@ -1,0 +1,10 @@
+READ BEFORE ANALYSIS
+- All timestamps are UTC; combine events using timestamp_utc, not row order.
+- A successful login proves an authentication event, NOT the real person's identity.
+- mfa_observed='no' in this synthetic case means the event records no MFA challenge; BASE-001 independently confirms the shared supplier account lacks MFA.
+- A process start alone does not establish malware, lateral movement or malicious intent.
+- Firewall ALLOW or DENY establishes a logged connection decision, not packet contents or data loss.
+- A successful backup job does not establish that a restore will work.
+- Correlation in time is NOT proof that one event caused another.
+- The scenario does not state that data was exfiltrated or that the supplier account was compromised.
+- Business expected outcomes in validation fixtures are educational acceptance targets, not incident truth labels.

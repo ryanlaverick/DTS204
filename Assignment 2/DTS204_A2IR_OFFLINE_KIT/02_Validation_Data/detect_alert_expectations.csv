@@ -1,0 +1,9 @@
+﻿test_id,desired_rule_result,rationale
+DTEST-01,ALERT,Shared no-MFA identity; failed sign-ins followed by success
+DTEST-02,NO_ALERT,MFA observed for successful sign-in; investigate separately if needed
+DTEST-03,ALERT,Privileged no-MFA identity; failed sign-ins followed by success
+DTEST-04,NO_ALERT,Single failure and MFA-enabled success
+DTEST-05,NO_ALERT,No successful sign-in; this particular detector does not cover brute-force-only sequences
+DTEST-06,NO_ALERT,Only one failed sign-in preceding success; alternate detections may still be valuable
+DTEST-07,ALERT,Named account with no-MFA sign-in preceded by repeated failures
+DTEST-08,ALERT,Service account pattern warrants triage although routine-job misconfiguration is possible

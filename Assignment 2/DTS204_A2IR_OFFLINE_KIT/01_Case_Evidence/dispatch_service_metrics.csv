@@ -1,0 +1,6 @@
+﻿event_id,timestamp_utc,service,metric,value,interpretation
+OPS-001,2026-10-19T08:05:00Z,Warehouse Dispatch,orders_backlogged,1,normal
+OPS-002,2026-10-19T08:18:00Z,Warehouse Dispatch,orders_backlogged,18,above normal
+OPS-003,2026-10-19T08:24:00Z,Warehouse Dispatch,orders_backlogged,67,service degradation
+OPS-004,2026-10-19T08:30:00Z,Warehouse Dispatch,orders_backlogged,123,customer dispatch delay suspected
+OPS-005,2026-10-19T08:38:00Z,Warehouse Dispatch,orders_backlogged,155,staff using manual dispatch checks

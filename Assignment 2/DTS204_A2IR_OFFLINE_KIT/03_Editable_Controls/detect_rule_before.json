@@ -1,0 +1,11 @@
+{
+  "rule_name": "Repeated failures followed by no-MFA success",
+  "lookback_minutes": 10,
+  "min_failures": 6,
+  "require_success": true,
+  "require_no_mfa": true,
+  "group_by": [
+    "account",
+    "source_ip"
+  ]
+}

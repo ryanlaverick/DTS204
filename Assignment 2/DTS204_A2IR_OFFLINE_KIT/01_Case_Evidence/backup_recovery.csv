@@ -1,0 +1,5 @@
+﻿event_id,asset,backup_type,latest_run_utc,job_status,restore_test_since_july,last_recorded_restore,note
+BACK-001,DISPATCH-DB-01,database_incremental,2026-10-19T07:00:00Z,SUCCESS,no,2026-04-02,restore_time_unverified
+BACK-002,DISPATCH-APP-01,application_image,2026-10-19T02:00:00Z,SUCCESS,no,2026-04-02,application_dependency_restore_unverified
+BACK-003,SUPPLIER-GW-01,configuration,2026-10-18T22:00:00Z,FAILED,no,2026-03-18,configuration_backup_failed
+BACK-004,DISPATCH-DB-01,database_full,2026-10-18T23:00:00Z,SUCCESS,no,2026-04-02,offsite_retention_not_confirmed

@@ -1,0 +1,22 @@
+NBLD-A2-IR  |  OFFLINE INVESTIGATION QUICK REFERENCE
+
+EXCEL (no installation beyond Excel): Data -> From Text/CSV -> Load. Use Filters on
+account, event_type or action; copy visible matching rows to a new worksheet / Save As.
+Use event_id as a stable reference, and include timestamp_utc.
+
+WINDOWS POWERSHELL (create student_outputs first):
+  New-Item -ItemType Directory student_outputs -Force
+  Import-Csv .\01_Case_Evidence\identity_signins.csv | Where-Object account -eq 'supplier_support'
+  Import-Csv .\01_Case_Evidence\endpoint_host_events.csv | Where-Object event_type -eq 'process_start'
+  Import-Csv .\01_Case_Evidence\network_firewall.csv | Where-Object action -eq 'DENY'
+
+LINUX:
+  grep 'supplier_support' 01_Case_Evidence/identity_signins.csv
+  grep 'process_start' 01_Case_Evidence/endpoint_host_events.csv
+  grep ',DENY,' 01_Case_Evidence/network_firewall.csv
+
+PYTHON 3:
+  python 04_Offline_Tools/filter_records.py 01_Case_Evidence/identity_signins.csv account=supplier_support --output student_outputs/Q1.csv
+
+No networking, admin privileges or SIEM service is used.
+For portable evidence, save the filtered rows/commands and explain one limitation.

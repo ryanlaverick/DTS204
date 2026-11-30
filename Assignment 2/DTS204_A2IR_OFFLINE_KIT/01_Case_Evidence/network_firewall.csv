@@ -1,0 +1,8 @@
+﻿event_id,timestamp_utc,source_ip,destination_ip,destination_port,protocol,action,rule_or_label,detail
+NET-001,2026-10-19T08:14:00Z,10.20.20.15,203.0.113.25,443,TCP,ALLOW,supplier_api_gateway,bytes_out=1500
+NET-002,2026-10-19T08:16:00Z,10.20.20.15,198.51.100.25,443,TCP,DENY,egress_filter,bytes_out=0
+NET-003,2026-10-19T08:17:00Z,10.20.20.15,10.20.20.30,445,TCP,ALLOW,internal_file_access,bytes_out=35000
+NET-004,2026-10-19T08:20:00Z,10.20.20.15,198.51.100.25,443,TCP,DENY,egress_filter,bytes_out=0
+NET-005,2026-10-19T08:22:00Z,10.20.20.15,203.0.113.25,443,TCP,ALLOW,supplier_api_gateway,bytes_out=900
+NET-006,2026-10-19T08:24:00Z,10.20.20.15,10.20.30.12,514,UDP,ALLOW,syslog_collector,bytes_out=2200
+NET-007,2026-10-19T08:27:00Z,10.20.10.43,198.51.100.25,443,TCP,DENY,egress_filter,bytes_out=0

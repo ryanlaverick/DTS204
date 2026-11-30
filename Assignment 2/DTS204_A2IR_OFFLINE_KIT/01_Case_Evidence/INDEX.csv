@@ -1,0 +1,9 @@
+﻿source,evidence_id_prefix,question_to_investigate,limitation
+identity_signins.csv,AUTH,"Who authenticated, when, from where, with what MFA record?",A recorded login is not proof of actor or compromise
+endpoint_host_events.csv,HOST,"What happened on hosts, and was any action blocked?",A suspicious process name is not proof of malware
+network_firewall.csv,NET,Which connections were permitted/blocked?,Does not expose payload or prove exfiltration
+email_user_reports.csv,MAIL,What did users report about possible phishing?,Click status unknown
+patch_vulnerability_status.csv,PATCH,Which controls require follow-up?,Missing patches are not proof of exploitation
+backup_recovery.csv,BACK,Which backup jobs exist and has restore been tested?,Job success does not establish restore success
+dispatch_service_metrics.csv,OPS,How did business disruption change?,Sequence not necessarily causation
+baseline_to_incident_status.csv,BASE,"What changed since A1, and what remains uncertain?","Common status only, no personal A1 results required"
