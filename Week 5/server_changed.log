@@ -1,0 +1,11 @@
+Serving HTTP on 127.0.0.1 port 8000 (http://127.0.0.1:8000/) ...
+127.0.0.1 - - [09/Oct/2026 10:06:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2026 10:06:50] "GET /orders.txt HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2026 10:06:51] code 404, message File not found
+127.0.0.1 - - [09/Oct/2026 10:06:51] "GET /missing.txt HTTP/1.1" 404 -
+127.0.0.1 - - [09/Oct/2026 10:06:52] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [09/Oct/2026 10:06:53] code 404, message File not found
+127.0.0.1 - - [09/Oct/2026 10:06:53] "GET /missing-again.txt HTTP/1.1" 404 -
+
+Keyboard interrupt received, exiting.
+Controlled practice change
