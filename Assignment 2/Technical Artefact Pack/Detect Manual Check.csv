@@ -1,0 +1,9 @@
+test_id,desired_rule_result,observed_BEFORE,observed_AFTER,pass_after,failed_count_in_window,success_without_mfa,your_explanation
+DTEST-01,ALERT,,,,,,
+DTEST-02,NO_ALERT,,,,,,
+DTEST-03,ALERT,,,,,,
+DTEST-04,NO_ALERT,,,,,,
+DTEST-05,NO_ALERT,,,,,,
+DTEST-06,NO_ALERT,,,,,,
+DTEST-07,ALERT,,,,,,
+DTEST-08,ALERT,,,,,,
