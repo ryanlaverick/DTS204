@@ -1,0 +1,7 @@
+event_id,timestamp_utc,account,source_ip,result,mfa_observed,account_type,detail
+AUTH-001,2026-10-19T08:10:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-002,2026-10-19T08:11:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-003,2026-10-19T08:12:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-004,2026-10-19T08:13:00Z,supplier_support,198.51.100.44,FAILURE,no,shared,invalid_password
+AUTH-005,2026-10-19T08:14:00Z,supplier_support,198.51.100.44,SUCCESS,no,shared,authenticated
+AUTH-012,2026-10-19T08:23:00Z,supplier_support,198.51.100.44,SESSION_END,no,shared,session_timeout

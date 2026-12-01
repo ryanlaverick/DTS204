@@ -1,0 +1,4 @@
+event_id,timestamp_utc,source_ip,destination_ip,destination_port,protocol,action,rule_or_label,detail
+NET-002,2026-10-19T08:16:00Z,10.20.20.15,198.51.100.25,443,TCP,DENY,egress_filter,bytes_out=0
+NET-004,2026-10-19T08:20:00Z,10.20.20.15,198.51.100.25,443,TCP,DENY,egress_filter,bytes_out=0
+NET-007,2026-10-19T08:27:00Z,10.20.10.43,198.51.100.25,443,TCP,DENY,egress_filter,bytes_out=0
